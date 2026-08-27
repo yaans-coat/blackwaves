@@ -5,11 +5,11 @@ Copyright (c) 2026 blackwaves Contributors
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, subject to the following conditions:
 
 1. Source Code vs. Third-Party Content
-The protections and permissions granted under the **blackwaves LICENSE 1.0** apply strictly and exclusively to the source code, design, and functionality of the Blackwaves web-proxy (the "Software"). 
+The protections and permissions granted under the blackwaves LICENSE 1.0 apply strictly and exclusively to the source code, design, and functionality of the Blackwaves web-proxy (the "Software"). 
 This license does **NOT** apply to, and does not grant any rights to, any third-party games, media, assets, or content accessed, proxied, or embedded through the Software ("Third-Party Content"). 
 
 2. Third-Party Content Attribution and Liability
-The Software acts as a pass-through proxy. All Third-Party Content accessed via Blackwaves is the intellectual property of their respective original creators and rights holders. 
+The Software acts as a pass-through proxy. All Third-Party Content accessed via blackwaves is the intellectual property of their respective original creators and rights holders. 
 *   The origins, creators, and source URLs of all Third-Party Content are credited in the project's `README.md` file.
 *   Users, forkers, and distributors of this Software are solely responsible for ensuring that their use, hosting, or distribution of Third-Party Content complies with the original creators' terms of service and applicable copyright law.
 *   Under no circumstances shall the Blackwaves contributors be held liable for the unauthorized distribution, modification, or use of Third-Party Content by users or distributors of this Software.
