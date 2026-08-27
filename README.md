@@ -1,4 +1,4 @@
-# waves!!
+# blackwaves
 
 [![join our discord](https://invidget.switchblade.xyz/dJvdkPRheV)](https://discord.gg/dJvdkPRheV)
 
